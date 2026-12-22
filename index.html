@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BESTRA — Un professionnel derrière ta porte</title>
+  <meta name="description" content="BESTRA, services à domicile en Tunisie : décrivez votre problème, l'IA l'analyse et vous met en relation avec des professionnels vérifiés près de chez vous.">
+  <meta name="theme-color" content="#0E3E81">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="BESTRA — Un professionnel derrière ta porte">
+  <meta property="og:description" content="Services à domicile en Tunisie : des professionnels vérifiés près de chez vous.">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="apple-touch-icon" href="assets/icon.png">
+  <link rel="preload" href="assets/fonts/SpaceGrotesk-Bold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Icônes Lucide (licence ISC, lucide.dev) -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none"><symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14" /> <path d="m19 12-7 7-7-7" /></symbol><symbol id="i-badge-check" viewBox="0 0 24 24"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /> <path d="m9 12 2 2 4-4" /></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" /></symbol><symbol id="i-file-text" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" /> <path d="M14 2v4a2 2 0 0 0 2 2h4" /> <path d="M10 9H8" /> <path d="M16 13H8" /> <path d="M16 17H8" /></symbol><symbol id="i-house" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" /> <path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></symbol><symbol id="i-lock" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2" ry="2" /> <path d="M7 11V7a5 5 0 0 1 10 0v4" /></symbol><symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /> <circle cx="12" cy="10" r="3" /></symbol><symbol id="i-map-pinned" viewBox="0 0 24 24"><path d="M18 8c0 3.613-3.869 7.429-5.393 8.795a1 1 0 0 1-1.214 0C9.87 15.429 6 11.613 6 8a6 6 0 0 1 12 0" /> <circle cx="12" cy="8" r="2" /> <path d="M8.714 14h-3.71a1 1 0 0 0-.948.683l-2.004 6A1 1 0 0 0 3 22h18a1 1 0 0 0 .948-1.316l-2-6a1 1 0 0 0-.949-.684h-3.712" /></symbol><symbol id="i-mic" viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z" /> <path d="M19 10v2a7 7 0 0 1-14 0v-2" /> <line x1="12" x2="12" y1="19" y2="22" /></symbol><symbol id="i-navigation" viewBox="0 0 24 24"><polygon points="3 11 22 2 13 21 11 13 3 11" /></symbol><symbol id="i-package" viewBox="0 0 24 24"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z" /> <path d="M12 22V12" /> <path d="m3.3 7 7.703 4.734a2 2 0 0 0 1.994 0L20.7 7" /> <path d="m7.5 4.27 9 5.15" /></symbol><symbol id="i-shield-check" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="m9 12 2 2 4-4" /></symbol><symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" /> <path d="M20 3v4" /> <path d="M22 5h-4" /> <path d="M4 17v2" /> <path d="M5 18H3" /></symbol><symbol id="i-store" viewBox="0 0 24 24"><path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7" /> <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8" /> <path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4" /> <path d="M2 7h20" /> <path d="M22 7v3a2 2 0 0 1-2 2a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 16 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 12 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 8 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 4 12a2 2 0 0 1-2-2V7" /></symbol><symbol id="i-user-round-check" viewBox="0 0 24 24"><path d="M2 21a8 8 0 0 1 13.292-6" /> <circle cx="10" cy="8" r="5" /> <path d="m16 19 2 2 4-4" /></symbol><symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <circle cx="9" cy="7" r="4" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <path d="M16 3.13a4 4 0 0 1 0 7.75" /></symbol><symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" /></symbol></svg>
+
+  <header class="topbar" id="topbar">
+    <div class="container topbar__inner">
+      <a class="brand" href="#top" aria-label="BESTRA">
+        <span class="brand__logo"><img src="assets/logo.png" alt="" width="28" height="28"></span>
+        <span class="brand__name">BESTRA</span>
+      </a>
+      <nav class="topbar__nav" aria-label="Sections" data-i18n-aria="aria.sections">
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#how" data-i18n="nav.how">Comment ça marche</a>
+        <a href="#pros" data-i18n="nav.pros">Professionnels</a>
+      </nav>
+      <div class="langs" role="group" aria-label="Langue" data-i18n-aria="aria.language">
+        <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+        <button type="button" data-lang="ar" aria-pressed="false" lang="ar">ع</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <video class="hero__media" id="hero-video" muted loop playsinline preload="metadata" poster="assets/hero.jpg" aria-hidden="true">
+        <source src="assets/hero.mp4" type="video/mp4">
+      </video>
+      <div class="hero__shade"></div>
+      <div class="container hero__content">
+        <p class="pill"><svg class="icon"><use href="#i-map-pin"/></svg><span data-i18n="hero.pill">Services à domicile en Tunisie</span></p>
+        <h1 id="hero-title" data-i18n="hero.title">Un professionnel derrière ta porte</h1>
+        <p class="hero__lead" data-i18n="hero.lead">Décrivez votre problème : l'IA l'analyse et vous met en relation avec des professionnels vérifiés près de chez vous.</p>
+        <a class="button button--yellow" href="#services"><span data-i18n="hero.cta">Découvrir</span><svg class="icon"><use href="#i-arrow-down"/></svg></a>
+        <ul class="assurances">
+          <li><svg class="icon"><use href="#i-badge-check"/></svg><span data-i18n="hero.verified">Pros vérifiés</span></li>
+          <li><svg class="icon"><use href="#i-lock"/></svg><span data-i18n="hero.payment">Paiement sécurisé</span></li>
+          <li><svg class="icon"><use href="#i-map-pin"/></svg><span data-i18n="hero.tracking">Suivi en temps réel</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <p class="eyebrow" data-i18n="services.eyebrow">Nos services</p>
+        <h2 id="services-title" data-i18n="services.title">Des pros pour chaque besoin de la maison</h2>
+        <ul class="trades">
+          <li class="trade"><img src="assets/categories/plomberie.jpg" alt="" loading="lazy" width="480" height="640"><span data-i18n="trade.plomberie">Plomberie &amp; Sanitaires</span></li>
+          <li class="trade"><img src="assets/categories/electricite.jpg" alt="" loading="lazy" width="480" height="640"><span data-i18n="trade.electricite">Électricité</span></li>
+          <li class="trade"><img src="assets/categories/climatisation.jpg" alt="" loading="lazy" width="480" height="640"><span data-i18n="trade.climatisation">Climatisation &amp; Chauffage</span></li>
+          <li class="trade"><img src="assets/categories/peinture.jpg" alt="" loading="lazy" width="480" height="640"><span data-i18n="trade.peinture">Peinture &amp; Revêtements</span></li>
+          <li class="trade"><img src="assets/categories/menuiserie.jpg" alt="" loading="lazy" width="480" height="640"><span data-i18n="trade.menuiserie">Menuiserie</span></li>
+          <li class="trade"><img src="assets/categories/serrurerie.jpg" alt="" loading="lazy" width="480" height="640"><span data-i18n="trade.serrurerie">Serrurerie</span></li>
+          <li class="trade"><img src="assets/categories/nettoyage.jpg" alt="" loading="lazy" width="480" height="640"><span data-i18n="trade.nettoyage">Ménage Résidentiel</span></li>
+          <li class="trade"><img src="assets/categories/jardinage.jpg" alt="" loading="lazy" width="480" height="640"><span data-i18n="trade.jardinage">Extérieur &amp; Espaces Verts</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--tight" aria-labelledby="why-title">
+      <div class="container">
+        <p class="eyebrow" data-i18n="why.eyebrow">Pourquoi BESTRA ?</p>
+        <h2 id="why-title" data-i18n="why.title">Du diagnostic au paiement, tout est simple</h2>
+        <ul class="promises">
+          <li class="promise">
+            <span class="promise__icon promise__icon--blue"><svg class="icon"><use href="#i-badge-check"/></svg></span>
+            <h3 data-i18n="why.pros.title">Des pros qualifiés à portée de main</h3>
+            <p data-i18n="why.pros.text">Chaque professionnel est vérifié par notre équipe avant sa première mission.</p>
+          </li>
+          <li class="promise">
+            <span class="promise__icon promise__icon--purple"><svg class="icon"><use href="#i-sparkles"/></svg></span>
+            <h3 data-i18n="why.ai.title">Diagnostic IA instantané</h3>
+            <p data-i18n="why.ai.text">Une photo, un message vocal ou quelques mots suffisent.</p>
+          </li>
+          <li class="promise">
+            <span class="promise__icon promise__icon--green"><svg class="icon"><use href="#i-map-pinned"/></svg></span>
+            <h3 data-i18n="why.gps.title">Suivi GPS en temps réel</h3>
+            <p data-i18n="why.gps.text">Suivez l'arrivée du professionnel sur la carte.</p>
+          </li>
+          <li class="promise">
+            <span class="promise__icon promise__icon--orange"><svg class="icon"><use href="#i-shield-check"/></svg></span>
+            <h3 data-i18n="why.pay.title">Paiement sécurisé</h3>
+            <p data-i18n="why.pay.text">Un devis clair avant l'intervention, un paiement en toute sécurité.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="how" aria-labelledby="how-title">
+      <div class="container">
+        <p class="eyebrow" data-i18n="how.eyebrow">Comment ça marche</p>
+        <h2 id="how-title" data-i18n="how.title">Votre demande en 4 étapes, depuis votre téléphone</h2>
+        <ol class="steps">
+          <li class="step">
+            <span class="step__number">1</span>
+            <h3><svg class="icon"><use href="#i-mic"/></svg><span data-i18n="how.1.title">Diagnostic</span></h3>
+            <p data-i18n="how.1.text">Décrivez votre problème par message vocal, photo ou texte.</p>
+          </li>
+          <li class="step">
+            <span class="step__number">2</span>
+            <h3><svg class="icon"><use href="#i-file-text"/></svg><span data-i18n="how.2.title">Rapport</span></h3>
+            <p data-i18n="how.2.text">L'IA identifie la panne et le métier qu'il vous faut.</p>
+          </li>
+          <li class="step">
+            <span class="step__number">3</span>
+            <h3><svg class="icon"><use href="#i-users"/></svg><span data-i18n="how.3.title">Professionnels</span></h3>
+            <p data-i18n="how.3.text">Comparez les professionnels proches de chez vous et choisissez.</p>
+          </li>
+          <li class="step">
+            <span class="step__number">4</span>
+            <h3><svg class="icon"><use href="#i-navigation"/></svg><span data-i18n="how.4.title">Suivi</span></h3>
+            <p data-i18n="how.4.text">Suivez l'intervention jusqu'à la fin, puis notez le professionnel.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--tight" aria-labelledby="passport-title">
+      <div class="container">
+        <div class="passport">
+          <span class="passport__icon"><svg class="icon"><use href="#i-house"/></svg></span>
+          <p class="eyebrow eyebrow--yellow" data-i18n="passport.eyebrow">Passeport Maison</p>
+          <h2 id="passport-title" data-i18n="passport.title">Ma maison, tout au même endroit</h2>
+          <p class="passport__text" data-i18n="passport.text">Fiche, équipements, documents, entretiens et budget — réunis sur une seule page.</p>
+          <ul class="chips">
+            <li data-i18n="passport.record">Fiche</li>
+            <li data-i18n="passport.equipment">Équipements</li>
+            <li data-i18n="passport.documents">Documents</li>
+            <li data-i18n="passport.maintenance">Entretiens</li>
+            <li data-i18n="passport.budget">Budget</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="pros" aria-label="Professionnels et fournisseurs" data-i18n-aria="aria.join">
+      <div class="container join">
+        <article class="join__card">
+          <div class="join__media">
+            <img src="assets/pro.jpg" alt="" loading="lazy" width="1024" height="768">
+            <span class="join__tag join__tag--blue" data-i18n="join.pro.tag">Professionnels</span>
+          </div>
+          <div class="join__body">
+            <h2 data-i18n="join.pro.title">Vous êtes professionnel ?</h2>
+            <p data-i18n="join.pro.text">Plombier, électricien, menuisier, peintre… Rejoignez BESTRA et recevez des missions près de chez vous.</p>
+            <ul class="benefits">
+              <li><svg class="icon"><use href="#i-map-pin"/></svg><span data-i18n="join.pro.b1">Des missions ciblées, près de chez vous</span></li>
+              <li><svg class="icon"><use href="#i-navigation"/></svg><span data-i18n="join.pro.b2">La navigation jusqu'au client</span></li>
+              <li><svg class="icon"><use href="#i-package"/></svg><span data-i18n="join.pro.b3">Vos pièces commandées auprès des fournisseurs</span></li>
+              <li><svg class="icon"><use href="#i-user-round-check"/></svg><span data-i18n="join.pro.b4">Inscription simple : email ou Google</span></li>
+            </ul>
+          </div>
+        </article>
+        <article class="join__card">
+          <div class="join__media">
+            <img src="assets/supplier.jpg" alt="" loading="lazy" width="1024" height="768">
+            <span class="join__tag join__tag--orange" data-i18n="join.supplier.tag">Fournisseurs</span>
+          </div>
+          <div class="join__body">
+            <h2 data-i18n="join.supplier.title">Quincaillerie, grossiste ou distributeur ?</h2>
+            <p data-i18n="join.supplier.text">Écoulez votre stock en temps réel auprès des professionnels sur le terrain.</p>
+            <ul class="benefits">
+              <li><svg class="icon"><use href="#i-store"/></svg><span data-i18n="join.supplier.b1">Les demandes de pièces des professionnels, en direct</span></li>
+              <li><svg class="icon"><use href="#i-check"/></svg><span data-i18n="join.supplier.b2">Vos offres, vos livraisons et vos encaissements au même endroit</span></li>
+            </ul>
+          </div>
+        </article>
+        <p class="join__note" data-i18n="join.note">L'inscription des professionnels et des fournisseurs se fait dans l'application BESTRA.</p>
+      </div>
+    </section>
+
+    <section class="section section--tight" aria-labelledby="final-title">
+      <div class="container">
+        <div class="final">
+          <svg class="final__mark" aria-hidden="true"><use href="#i-wrench"/></svg>
+          <h2 id="final-title" data-i18n="final.title">Un souci à la maison ?</h2>
+          <p data-i18n="final.text">Décrivez-le en quelques mots : BESTRA trouve le bon professionnel.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a class="brand brand--dark" href="#top" aria-label="BESTRA">
+        <span class="brand__logo"><img src="assets/logo.png" alt="" width="24" height="24"></span>
+        <span class="brand__name">BESTRA</span>
+      </a>
+      <p class="footer__slogan" data-i18n="hero.title">Un professionnel derrière ta porte</p>
+      <p class="footer__copy">© <span id="year">2026</span> BESTRA</p>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
