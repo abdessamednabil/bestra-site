@@ -99,6 +99,16 @@ a { color: inherit; }
 }
 .button:hover { transform: translateY(-1px); }
 .button--yellow { background: var(--yellow); color: var(--ink); box-shadow: 0 10px 24px rgba(255, 193, 7, 0.3); }
+.button--ghost { background: rgba(255, 255, 255, 0.12); color: var(--white); border: 1px solid rgba(255, 255, 255, 0.35); }
+.button--ink { position: relative; background: var(--ink); color: var(--white); box-shadow: 0 10px 24px rgba(23, 29, 38, 0.25); }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.actions .button { margin-top: 0; }
+.actions__meta { margin-top: 10px; font-size: 0.88rem; color: rgba(255, 255, 255, 0.7); }
+.topbar__download {
+  display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 999px;
+  background: var(--yellow); color: var(--ink); font-weight: 600; font-size: 0.92rem; text-decoration: none;
+}
+.topbar__download .icon { width: 17px; height: 17px; }
 .assurances { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 26px; font-size: 0.92rem; color: rgba(255, 255, 255, 0.9); }
 .assurances li { display: inline-flex; align-items: center; gap: 7px; }
 .assurances .icon { color: var(--yellow); }
@@ -171,12 +181,18 @@ h2 { margin-top: 10px; font-size: clamp(1.7rem, 3.4vw, 2.5rem); font-weight: 700
   color: var(--blue); background: rgba(14, 62, 129, 0.08);
 }
 .join__note { grid-column: 1 / -1; text-align: center; color: var(--muted); font-size: 0.95rem; }
+.join__download {
+  grid-column: 1 / -1; justify-self: center; display: inline-flex; align-items: center; gap: 8px;
+  margin-top: -8px; color: var(--blue); font-weight: 600; text-decoration: none;
+}
+.join__download:hover { text-decoration: underline; }
 
 .final {
   position: relative; overflow: hidden; padding: clamp(28px, 5vw, 52px); border-radius: 28px; background: var(--yellow);
 }
 .final h2 { margin-top: 0; }
 .final p { margin-top: 10px; max-width: 520px; font-size: 1.08rem; color: rgba(23, 29, 38, 0.75); }
+.final .final__hint { position: relative; margin-top: 14px; font-size: 0.92rem; color: rgba(23, 29, 38, 0.68); }
 .final__mark {
   position: absolute; inset-inline-end: -10px; bottom: -24px; width: 190px; height: 190px;
   fill: none; stroke: rgba(23, 29, 38, 0.08); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round;
@@ -192,7 +208,7 @@ h2 { margin-top: 10px; font-size: clamp(1.7rem, 3.4vw, 2.5rem); font-weight: 700
   .join { grid-template-columns: 1fr; }
 }
 @media (max-width: 720px) {
-  .topbar__nav { display: none; }
+  .topbar__nav, .topbar__download { display: none; }
   .langs { margin-inline-start: auto; }
   .section { padding-block: 64px; }
   .section--tight { padding-block: 0 64px; }

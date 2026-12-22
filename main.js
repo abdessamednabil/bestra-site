@@ -69,6 +69,11 @@ const translations = {
     'join.note': 'يتم تسجيل الحرفيين والمزوّدين عبر تطبيق BESTRA.',
     'final.title': 'مشكلة في المنزل؟',
     'final.text': 'صفها ببضع كلمات: BESTRA تجد لك الحرفي المناسب.',
+    'download.cta': 'حمّل التطبيق',
+    'download.short': 'تحميل',
+    'download.meta': 'لأجهزة أندرويد · مجاني',
+    'download.android': 'حمّل لأجهزة أندرويد',
+    'download.hint': 'افتح ملف BESTRA.apk بعد تحميله. إذا طلب الهاتف ذلك، اسمح بالتثبيت من المتصفح.',
   },
   en: {
     'meta.title': 'BESTRA — A professional at your door',
@@ -139,6 +144,11 @@ const translations = {
     'join.note': 'Professionals and suppliers sign up in the BESTRA app.',
     'final.title': 'A problem at home?',
     'final.text': 'Describe it in a few words: BESTRA finds the right professional.',
+    'download.cta': 'Download the app',
+    'download.short': 'Download',
+    'download.meta': 'For Android · free',
+    'download.android': 'Download for Android',
+    'download.hint': 'Open BESTRA.apk once downloaded. If your phone asks, allow installing from your browser.',
   },
 };
 
